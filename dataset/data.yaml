@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['hasar', 'saglam_kutu']
+
+roboflow:
+  workspace: saysal-grnt-ileme
+  project: box-damage-detection
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/saysal-grnt-ileme/box-damage-detection/dataset/1
